@@ -1,74 +1,43 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Cadastro</title>
-
-<style>
-  body {
-    font-family: Arial;
-    background: #f1f5f9;
-    text-align: center;
-  }
-
-  .container {
-    background: white;
-    padding: 30px;
-    margin: 50px auto;
-    width: 300px;
-    border-radius: 10px;
-    box-shadow: 0 0 10px #ccc;
-  }
-
-  input {
-    width: 90%;
-    padding: 10px;
-    margin: 10px 0;
-  }
-
-  button {
-    padding: 10px;
-    width: 100%;
-    background: #1e40af;
-    color: white;
-    border: none;
-    cursor: pointer;
-  }
-
-</style>
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<div class="container">
+    <header>
+        <h1>Seu Nome Aqui</h1>
+        <p>Desenvolvedor em Formação</p>
+    </header>
 
-  <h2>Cadastro</h2>
+    <section id="sobre">
+        <h2>Sobre Mim</h2>
+        <p>Olá! Sou estudante de tecnologia e apaixonado por criar soluções digitais. Meu objetivo é aprender cada vez mais sobre o mundo do desenvolvimento web.</p>
+    </section>
 
-  <input type="text" id="nome" placeholder="Digite seu nome">
-  <input type="number" id="idade" placeholder="Digite sua idade">
+    <section id="projetos">
+        <h2>Projetos</h2>
+        <div class="container-projetos">
+            <article class="card">
+                <h3>Meu Primeiro Site</h3>
+                <p>Um projeto simples em HTML para praticar tags básicas.</p>
+                <a href="https://google.com" target="_blank">Ver Projeto</a>
+            </article>
 
-  <button onclick="validar()">Enviar</button>
+            <article class="card">
+                <h3>Sistema Escolar</h3>
+                <p>Lógica de programação aplicada para gestão de notas.</p>
+                <a href="https://google.com" target="_blank">Ver Projeto</a>
+            </article>
+        </div>
+    </section>
 
-  <p id="mensagem"></p>
-
-</div>
-
-<script>
-function validar() {
-  var nome = document.getElementById("nome").value;
-  var idade = document.getElementById("idade").value;
-
-  if (nome == "" || idade == "") {
-    document.getElementById("mensagem").innerText = "Preencha todos os campos!";
-  } else if (idade < 18) {
-    document.getElementById("mensagem").innerText = "Você é menor de idade.";
-  } else {
-    document.getElementById("mensagem").innerText = "Cadastro realizado com sucesso!";
-  }
-}
-</script>
-
-</body>
-</html>
+    <section id="contato">
+        <h2>Contato</h2>
+        <form id="meuFormulario">
+            <input type="text" id="nome" placeholder="Seu Nome" required>
+            <textarea id="mensagem" placeholder="Sua Mensagem" required></textarea>
+            <button type="submit">Enviar</button
